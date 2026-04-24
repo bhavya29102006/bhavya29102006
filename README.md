@@ -18,9 +18,7 @@
 ## 🧑‍💻 About Me
 
 - 🎓 **B.E. in Electronics & Communication Engineering** @ UIET Panjab University, Chandigarh
-- 📅 **2nd Year · Semester 4** · CGPA: **7.6 / 10**
 - 💡 Passionate about building **responsive, user-friendly web apps** and **assistive hardware**
-- 🧠 Solved **200+ problems on LeetCode** — arrays, trees, DP, and more
 - 🌐 Member of **Google Developer Groups (GDG)** on campus
 - 📫 Reach me at **bhavyagupta2906@gmail.com**
 - 🎯 Currently seeking a **Frontend Developer Internship**
@@ -120,7 +118,7 @@ A clean, interactive task management app built with vanilla JS.
 
 ## 🌱 Currently
 
-- 🔭 Working on improving my **React.js & full-stack** skills
+- 🔭 Working on improving my **Next.js & full-stack** skills
 - 📖 Deep diving into **Data Structures & Algorithms**
 - 🤝 Active in **Google Developer Groups (GDG)** campus chapter
 - 🎯 Looking for a **Frontend Developer Internship**
