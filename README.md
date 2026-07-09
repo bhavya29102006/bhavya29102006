@@ -2,9 +2,9 @@
 
 # 👋 Hey, I'm Bhavya Gupta
 
-### 🚀 Frontend Developer · ECE Student · DSA Enthusiast
+### 🚀 Backend Developer · ECE Student · DSA Enthusiast
 
-*"Web dev by day, DSA by night. Building the frontend, breaking limits."*
+*"Building APIs by day, solving DSA by night. From frontend to backend — leveling up the stack."*
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/bhavya2906)
 [![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/bhavya29102006)
@@ -18,14 +18,22 @@
 ## 🧑‍💻 About Me
 
 - 🎓 **B.E. in Electronics & Communication Engineering** @ UIET Panjab University, Chandigarh
-- 💡 Passionate about building **responsive, user-friendly web apps** and **assistive hardware**
+- 🔧 Currently sharpening my **backend development** skills — Node.js, Express, MongoDB & Docker
+- 💡 Passionate about building **scalable APIs, microservices** and **assistive hardware**
 - 🌐 Member of **Google Developer Groups (GDG)** on campus
 - 📫 Reach me at **bhavyagupta2906@gmail.com**
-- 🎯 Currently seeking a **Frontend Developer Internship**
+- 🎯 Currently seeking a **Backend Developer Internship**
 
 ---
 
 ## 🛠️ Tech Stack
+
+### Backend
+![Node.js](https://img.shields.io/badge/Node.js-43853D?style=for-the-badge&logo=node.js&logoColor=white)
+![Express.js](https://img.shields.io/badge/Express.js-000000?style=for-the-badge&logo=express&logoColor=white)
+![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
+![JWT](https://img.shields.io/badge/JWT-000000?style=for-the-badge&logo=jsonwebtokens&logoColor=white)
 
 ### Frontend
 ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
@@ -43,6 +51,7 @@
 ### Tools & Platforms
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
 ![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
+![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=for-the-badge&logo=githubactions&logoColor=white)
 ![Appwrite](https://img.shields.io/badge/Appwrite-FD366E?style=for-the-badge&logo=appwrite&logoColor=white)
 ![Vercel](https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white)
 ![Power BI](https://img.shields.io/badge/Power_BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black)
@@ -51,6 +60,22 @@
 ---
 
 ## 🚀 Featured Projects
+
+### 🚪 [API Gateway — Reverse Proxy + Load Balancer](https://github.com/bhavya29102006/API-GATEWAY)
+> Node.js · Express · Docker · Jest & Supertest · GitHub Actions CI/CD
+
+A from-scratch API Gateway built to understand how production tools like NGINX, Kong, and AWS API Gateway actually work under the hood — no external gateway libraries used.
+
+- 🔀 Reverse proxy routing to backend services based on URL path
+- ⚖️ Round-robin load balancing across multiple service instances
+- ❤️ Automated health checks — stops routing to backends that go down
+- 🛡️ Rate limiting to protect backends from being overwhelmed
+- 🐳 Fully Dockerized — spins up gateway + 3 backend services with one command
+- ✅ Unit + integration tests (Jest & Supertest), run automatically via GitHub Actions on every push
+
+**[📂 Source Code](https://github.com/bhavya29102006/API-GATEWAY)**
+
+---
 
 ### 📝 [MegaBlog — Full Stack Blogging Platform](https://github.com/bhavya29102006/megablog)
 > React.js · Tailwind CSS · Appwrite (BaaS) · Vercel
@@ -75,16 +100,6 @@ Smart wearable glasses that provide real-time obstacle alerts using vibration fe
 - 🔧 Fully self-designed circuit and embedded firmware
 
 **[📂 Source Code](https://github.com/bhavya29102006/ultrasonic-obstacle-detector)**
-
----
-
-### ✅ [TODO App — Dynamic Task Manager](https://github.com/bhavya29102006)
-> JavaScript · HTML · CSS · DOM Manipulation
-
-A clean, interactive task management app built with vanilla JS.
-
-- ⚡ Dynamic DOM manipulation with real-time UI updates
-- 🔄 Full CRUD — Create, Read, Update, Delete tasks
 
 ---
 
@@ -118,10 +133,11 @@ A clean, interactive task management app built with vanilla JS.
 
 ## 🌱 Currently
 
-- 🔭 Working on improving my **Next.js & full-stack** skills
+- 🔭 Building backend systems with **Node.js, Express, MongoDB & Docker**
+- 🐳 Exploring **containerization & microservices architecture**
 - 📖 Deep diving into **Data Structures & Algorithms**
 - 🤝 Active in **Google Developer Groups (GDG)** campus chapter
-- 🎯 Looking for a **Frontend Developer Internship**
+- 🎯 Looking for a **Backend Developer Internship**
 
 ---
 
